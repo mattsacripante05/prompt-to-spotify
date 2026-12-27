@@ -1,0 +1,7 @@
+# Copia questo file in `.dev.vars` per sviluppo locale (`npm run dev`)
+# e per caricare i secret su Cloudflare (`npx cf deploy --secrets-file .dev.vars`).
+
+SPOTIFY_CLIENT_ID=inserisci_spotify_client_id
+SPOTIFY_CLIENT_SECRET=inserisci_spotify_client_secret
+GEMINI_API_KEY=inserisci_la_tua_chiave_google_ai_studio
+SESSION_SECRET=stringa_casuale_almeno_32_caratteri

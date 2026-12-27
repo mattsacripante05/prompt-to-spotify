@@ -1,0 +1,25 @@
+{
+  "name": "prompt-to-spotify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "cf dev -- --port 8888 --host 127.0.0.1",
+    "build": "cf build",
+    "deploy": "cf deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "latest",
+    "@cloudflare/workers-types": "latest",
+    "cf": "latest",
+    "typescript": "^5.8.0",
+    "vite": "latest"
+  },
+  "allowScripts": {
+    "workerd@1.20261217.1": true
+  }
+}
